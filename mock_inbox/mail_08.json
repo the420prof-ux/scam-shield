@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "receipts@store.example",
+    "body":  "Thanks for shopping. Your receipt for order 8812 is below. No action needed.",
+    "id":  "08",
+    "subject":  "Your receipt"
+}

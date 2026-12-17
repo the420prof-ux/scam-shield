@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "sam@yourteam.example",
+    "body":  "Tomorrow\u0027s 10 am meeting is now at 11 am in Room B.",
+    "id":  "04",
+    "subject":  "Meeting moved"
+}

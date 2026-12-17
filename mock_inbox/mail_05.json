@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "billing@amazon-orders.top",
+    "body":  "Update your card number immediately at http://192.168.4.7/pay or your order is cancelled.",
+    "id":  "05",
+    "subject":  "Final notice: payment failed"
+}

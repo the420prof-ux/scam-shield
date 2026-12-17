@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "alerts@yourbank.example",
+    "body":  "Your monthly statement is available. Log in to the official app to view it. We never ask for your password by email.",
+    "id":  "12",
+    "subject":  "Statement ready"
+}

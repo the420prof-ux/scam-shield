@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "it-help@microsoft-support.click",
+    "body":  "Your account is suspended. Open invoice.zip and sign in to verify your identity within 12 hours.",
+    "id":  "09",
+    "subject":  "Security alert"
+}

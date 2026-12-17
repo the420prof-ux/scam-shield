@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "orders@localbakery.example",
+    "body":  "Your sourdough order #4471 is ready for pickup today until 5 pm.",
+    "id":  "02",
+    "subject":  "Your pickup is ready"
+}

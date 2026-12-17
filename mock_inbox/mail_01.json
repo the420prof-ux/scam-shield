@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "security@paypa1-support.com",
+    "body":  "Click http://paypa1-verify.example/login within 24 hours and enter your password or it will be closed.",
+    "id":  "01",
+    "subject":  "Your account is locked"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "irs-refunds@gov-claims.example",
+    "body":  "Pay a 50 dollar release fee with gift cards to receive 1,900 dollars.",
+    "id":  "03",
+    "subject":  "You are owed a tax refund"
+}

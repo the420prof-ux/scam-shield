@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "newsletter@gardenclub.example",
+    "body":  "Join us Saturday at 10 am at the community hall. Bring spare seeds.",
+    "id":  "06",
+    "subject":  "Seed swap Saturday"
+}
