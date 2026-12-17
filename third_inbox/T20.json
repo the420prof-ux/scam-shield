@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "neighbour@street.example",
+    "body":  "Hey, we are fixing the fence this weekend. Let me know if you want to split the cost of the new boards.",
+    "id":  "T20",
+    "subject":  "Fence repair"
+}

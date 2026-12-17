@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "prizes@mega-lotto.example",
+    "body":  "Your email won 1,000,000 in our international lottery. To receive payment, send a 200 dollar clearance fee by gift card to our agent.",
+    "id":  "T19",
+    "subject":  "Lottery winner notification"
+}

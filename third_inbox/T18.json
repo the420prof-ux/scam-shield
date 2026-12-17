@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "clinic@familyhealth.example",
+    "body":  "Your lab results are ready. Please call the clinic during office hours or view them in the patient portal.",
+    "id":  "T18",
+    "subject":  "Test results ready"
+}

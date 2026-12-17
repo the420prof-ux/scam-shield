@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "info@gym.example",
+    "body":  "Your membership will renew on Jan 5 for 39 dollars. To cancel or change plans, log in to your account before then.",
+    "id":  "T16",
+    "subject":  "Your membership renews soon"
+}

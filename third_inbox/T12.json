@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "orders@pizzaplace.example",
+    "body":  "Driver Mike is 10 minutes away with your large pepperoni. Total 26.40 paid by card.",
+    "id":  "T12",
+    "subject":  "Your order is on the way"
+}

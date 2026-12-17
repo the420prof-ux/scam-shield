@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "boss.martin@company-exec.example",
+    "body":  "I need you to handle something urgent for me today. Reply as soon as you get this, I cannot take calls right now.",
+    "id":  "T17",
+    "subject":  "Are you available"
+}

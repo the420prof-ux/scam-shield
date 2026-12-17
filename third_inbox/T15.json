@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "lawyer@estate-claims.example",
+    "body":  "A distant relative left you an inheritance. Reply with your full name, date of birth and bank details so we can transfer the funds. Keep this confidential.",
+    "id":  "T15",
+    "subject":  "Unclaimed inheritance of 4.2 million"
+}

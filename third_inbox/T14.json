@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "landlord@rentals.example",
+    "body":  "A technician will visit Tuesday between 9 and 12 to inspect the furnace. Please make sure someone can let them in.",
+    "id":  "T14",
+    "subject":  "Furnace inspection"
+}

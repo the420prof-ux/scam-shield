@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "it-desk@yourcompany-helpdesk.example",
+    "body":  "Your network password expires today. Sign in here to keep your password: http://yourcompany-helpdesk.example/keep",
+    "id":  "T13",
+    "subject":  "Password expires in 24 hours"
+}
