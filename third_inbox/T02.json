@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "no-reply@accounts.google.com",
+    "body":  "You asked to reset your password. Use the link below within 1 hour. If you did not ask for this, ignore this email.",
+    "id":  "T02",
+    "subject":  "Password reset requested"
+}

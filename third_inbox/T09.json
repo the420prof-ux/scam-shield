@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "support@fedex-parcels.xyz",
+    "body":  "Your package is held at customs. Pay the 4.20 fee at http://fedex-customs-fee.example/pay or it will be returned.",
+    "id":  "T09",
+    "subject":  "Customs fee required"
+}

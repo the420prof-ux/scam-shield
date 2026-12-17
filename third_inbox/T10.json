@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "events@curlingclub.example",
+    "body":  "Sign-ups for the January bonspiel are open. Teams of four, 120 per team. E-transfer to the club treasurer or pay at the bar.",
+    "id":  "T10",
+    "subject":  "Bonspiel sign-up"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "alerts@utility-company.example",
+    "body":  "Your December bill of 88.20 is ready. It is due Jan 10. Pay online through your account or by the usual methods.",
+    "id":  "T06",
+    "subject":  "Your bill is ready"
+}

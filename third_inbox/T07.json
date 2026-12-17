@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "accounts@vendor-billing.example",
+    "body":  "Please note our bank details have changed. Update your records and send the next payment to the new account number below. Confirm once done.",
+    "id":  "T07",
+    "subject":  "Change of bank details"
+}

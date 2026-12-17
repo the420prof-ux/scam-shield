@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "refunds@onlinestore.example",
+    "body":  "We refunded 34.50 dollars to your original payment method for order 5532. It may take 3 to 5 business days to appear.",
+    "id":  "T04",
+    "subject":  "Your refund has been issued"
+}

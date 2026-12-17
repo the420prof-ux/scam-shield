@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "technician@windows-defender-alert.click",
+    "body":  "Your computer is infected. Call our toll free number now and allow remote access so our technician can remove it. Do not turn off your PC.",
+    "id":  "T03",
+    "subject":  "Virus detected"
+}
