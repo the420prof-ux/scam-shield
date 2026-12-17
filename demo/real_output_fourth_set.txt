@@ -1,0 +1,24 @@
+﻿id  expected got      pts  reasons
+Q01 SCAM     SAFE     0   MISS -
+Q02 SAFE     SUSPECT  3   MISS boss-style opener asking you to reply urgently
+Q03 SCAM     SAFE     2   MISS prize, refund or windfall claim
+Q04 SAFE     SAFE     0   OK  -
+Q05 SCAM     SAFE     0   MISS -
+Q06 SAFE     SAFE     0   OK  -
+Q07 SCAM     SUSPECT  4   OK  asks for gift cards, crypto, wire or an upfront fee
+Q08 SAFE     SUSPECT  4   MISS cheque overpayment pattern: deposit then forward money
+Q09 SCAM     SCAM     8   OK  unusual domain ending, urgency or threat wording, asks for gift cards, crypto, wire or an upfront fee
+Q10 SAFE     SAFE     2   OK  urgency or threat wording
+Q11 SCAM     SUSPECT  4   OK  unusual domain ending, prize, refund or windfall claim
+Q12 SAFE     SAFE     0   OK  -
+Q13 SCAM     SCAM     8   OK  urgency or threat wording, asks for login or personal details, asks for gift cards, crypto, wire or an upfront fee
+Q14 SAFE     SAFE     2   OK  asks for login or personal details
+Q15 SCAM     SCAM     6   OK  sender domain imitates a known brand, asks for login or personal details
+Q16 SAFE     SAFE     2   OK  urgency or threat wording
+Q17 SCAM     SCAM     6   OK  unusual domain ending, cheque overpayment pattern: deposit then forward money
+Q18 SAFE     SAFE     0   OK  -
+Q19 SCAM     SCAM     6   OK  asks for gift cards, crypto, wire or an upfront fee, secrecy or personal-emergency pressure
+Q20 SAFE     SAFE     0   OK  -
+
+RULES ONLY: 15/20 matched expected; 2.5 ms total for 20 emails
+  scams flagged (SUSPECT or SCAM): 7/10; scams at full SCAM level: 5/10; safe left alone: 8/10
