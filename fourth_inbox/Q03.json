@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "billing@norton-renewal.example",
+    "body":  "Thank you for renewing. If you did not authorise this charge, call 1-888-555-0142 right away to cancel and get a refund.",
+    "id":  "Q03",
+    "subject":  "Your subscription renewed for 399.99"
+}

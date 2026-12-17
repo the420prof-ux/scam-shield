@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "alerts@canadapost-notice.example",
+    "body":  "Your parcel was delivered to your front door at 1:42 pm. Tracking 7123 4412 009. No action is needed.",
+    "id":  "Q06",
+    "subject":  "Parcel delivered"
+}

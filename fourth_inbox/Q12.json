@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "team@yogastudio.example",
+    "body":  "Our Tuesday class moves to 6 pm starting January. Mats are provided. Hope to see you there.",
+    "id":  "Q12",
+    "subject":  "Class schedule update"
+}

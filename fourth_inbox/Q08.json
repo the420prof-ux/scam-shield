@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "tellers@mybank.example",
+    "body":  "To deposit your cheque, use the mobile app or visit a branch with ID. We will never ask you to forward any part of a deposit.",
+    "id":  "Q08",
+    "subject":  "How to deposit your cheque"
+}

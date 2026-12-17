@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "verify@paypal-security-team.example",
+    "body":  "We limited your account. Scan the QR code in this email to confirm your identity and enter your card number.",
+    "id":  "Q15",
+    "subject":  "Unusual activity"
+}

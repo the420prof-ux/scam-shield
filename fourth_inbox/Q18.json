@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "news@localpaper.example",
+    "body":  "Skating at the lake on Saturday, hot chocolate at the library on Sunday. Details on our site.",
+    "id":  "Q18",
+    "subject":  "Weekend events"
+}

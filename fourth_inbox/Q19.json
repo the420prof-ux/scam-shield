@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "assistant@ceo-office-mail.example",
+    "body":  "I need you to process a wire transfer today and keep this between us. Send the account details and confirm once done. I am boarding a flight and cannot talk.",
+    "id":  "Q19",
+    "subject":  "Confidential wire request"
+}

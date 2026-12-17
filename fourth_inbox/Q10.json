@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "billing@internetco.example",
+    "body":  "Your card on file was declined. Please update your payment method in your account settings within 7 days to avoid interruption.",
+    "id":  "Q10",
+    "subject":  "Payment failed, please update"
+}

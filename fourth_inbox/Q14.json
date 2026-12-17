@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "no-reply@airline.example",
+    "body":  "Check in for your flight on Dec 28 is open. Log in with your booking reference to choose seats and get your boarding pass.",
+    "id":  "Q14",
+    "subject":  "Check in now open"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "support@routerco.example",
+    "body":  "Thanks for contacting us. If you would like, we can schedule a screen-share session. Reply with a time and we will send a calendar invite.",
+    "id":  "Q04",
+    "subject":  "Re: your support ticket 4419"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "insurance@homeinsure.example",
+    "body":  "Your home policy renews on Feb 1. Your new premium is 62 dollars a month. Review the details in your online account or call your agent.",
+    "id":  "Q20",
+    "subject":  "Policy renewal"
+}

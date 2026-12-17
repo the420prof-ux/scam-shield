@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "manager@yourcompany.example",
+    "body":  "Are you available tomorrow at 2 pm for a 20 minute one on one about the project plan? Reply with a time that suits you.",
+    "id":  "Q02",
+    "subject":  "Quick 1:1 tomorrow?"
+}

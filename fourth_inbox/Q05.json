@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "officer@court-summons-notice.example",
+    "body":  "A warrant has been issued in your name. Pay the 850 dollar settlement today with prepaid cards to avoid arrest. Do not tell anyone.",
+    "id":  "Q05",
+    "subject":  "Final court summons"
+}
