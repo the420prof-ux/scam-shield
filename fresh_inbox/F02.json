@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "appointments@smilecare-dental.example",
+    "body":  "Hi Alex, this is a reminder of your cleaning on Friday at 2 pm. Reply C to confirm or call us to reschedule.",
+    "id":  "F02",
+    "subject":  "Appointment reminder"
+}

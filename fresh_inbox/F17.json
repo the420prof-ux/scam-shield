@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "grants@gov-benefit-office.example",
+    "body":  "You have been selected to receive a government grant. Pay a small processing fee with an e-transfer to claim your money.",
+    "id":  "F17",
+    "subject":  "You qualify for a 5000 grant"
+}

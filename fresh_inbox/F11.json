@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "invoice@quickbooks-billing.example",
+    "body":  "Please review the attached invoice. Open Invoice_88213.exe to view and approve payment immediately.",
+    "id":  "F11",
+    "subject":  "Invoice 88213 attached"
+}

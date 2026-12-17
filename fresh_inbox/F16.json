@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "school@riverside-elementary.example",
+    "body":  "Reminder: picture day is Thursday. Please send the order form back by Wednesday.",
+    "id":  "F16",
+    "subject":  "Picture day"
+}

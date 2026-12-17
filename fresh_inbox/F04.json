@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "security@github.com",
+    "body":  "We noticed a sign-in from a new device. If this was you, no action is needed. If not, review your sessions in settings.",
+    "id":  "F04",
+    "subject":  "New sign-in to your account"
+}

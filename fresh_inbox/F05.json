@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "hr-payroll@acme-payroll.example",
+    "body":  "Payroll is changing banks. Reply with your new account number and routing details by end of day so you are paid on time.",
+    "id":  "F05",
+    "subject":  "Update your direct deposit"
+}

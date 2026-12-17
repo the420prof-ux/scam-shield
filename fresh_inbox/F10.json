@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "coach@minorhockey.example",
+    "body":  "Tonight\u0027s practice is cancelled due to the cold snap. See you Saturday at 9 am.",
+    "id":  "F10",
+    "subject":  "Practice cancelled"
+}

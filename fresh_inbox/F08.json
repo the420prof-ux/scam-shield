@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "orders@shopify-store.example",
+    "body":  "Order 20931 is on its way. Track it at https://store.example/track/20931. Estimated delivery Dec 20.",
+    "id":  "F08",
+    "subject":  "Your order has shipped"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "admin@mailbox-quota.xyz",
+    "body":  "Your mailbox is 99 percent full. Click here to log in and keep your emails or they will be deleted.",
+    "id":  "F09",
+    "subject":  "Mailbox full"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "library@citylibrary.example",
+    "body":  "Your book Gardening in Cold Climates is due on Dec 22. Renew online or return it to any branch.",
+    "id":  "F06",
+    "subject":  "Book due soon"
+}

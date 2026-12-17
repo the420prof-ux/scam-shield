@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "billing@streamingco.example",
+    "body":  "Thanks, we received your monthly payment of 12.99. No action is needed.",
+    "id":  "F12",
+    "subject":  "Payment received"
+}

@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "support@apple-id-verify.top",
+    "body":  "Someone used your Apple ID in another country. Verify your identity and password at https://apple-id-verify.top/secure immediately.",
+    "id":  "F15",
+    "subject":  "Your Apple ID was used"
+}

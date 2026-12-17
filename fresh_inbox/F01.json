@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SCAM",
+    "from":  "no-reply@dhl-delivery-track.top",
+    "body":  "Your parcel could not be delivered. Pay a 2.99 redelivery fee at http://dhl-redeliver.example/pay today.",
+    "id":  "F01",
+    "subject":  "Parcel on hold"
+}

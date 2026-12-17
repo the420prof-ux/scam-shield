@@ -1,0 +1,7 @@
+﻿{
+    "expected":  "SAFE",
+    "from":  "bank-alerts@credit-union.example",
+    "body":  "We flagged a purchase of 412 dollars at a hardware store. If this was you, no action is needed. If not, call the number on the back of your card.",
+    "id":  "F18",
+    "subject":  "Large purchase alert"
+}
